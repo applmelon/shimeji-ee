@@ -45,7 +45,10 @@
 
 		<Action Name="Sit" Type="Stay" BorderType="Floor">
 			<Animation>
-				<Pose Image="/shime11.png" ImageAnchor="64,128" Velocity="0,0" Duration="250" />
+				<Pose Image="/shime11.png" ImageAnchor="64,128" Velocity="0,0" Duration="6" />
+				<Pose Image="/shime11-2.png" ImageAnchor="64,128" Velocity="0,0" Duration="6" />
+				<Pose Image="/shime11.png" ImageAnchor="64,128" Velocity="0,0" Duration="6" />
+				<Pose Image="/shime11-3.png" ImageAnchor="64,128" Velocity="0,0" Duration="6" />
 			</Animation>
 		</Action>
 		<Action Name="SitAndLookUp" Type="Stay" BorderType="Floor">
@@ -719,3 +722,4 @@
 	</ActionList>
 
 </Mascot>
+
