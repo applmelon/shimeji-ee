@@ -65,14 +65,17 @@
 
 		<Action Name="SitAndSpinHeadAction" Type="Animate" BorderType="Floor">
 			<Animation>
-				<Pose Image="/shime26.png" ImageAnchor="64,128" Velocity="0,0" Duration="5" />
-				<Pose Image="/shime15.png" ImageAnchor="64,128" Velocity="0,0" Duration="5" />
-				<Pose Image="/shime27.png" ImageAnchor="64,128" Velocity="0,0" Duration="5" />
-				<Pose Image="/shime16.png" ImageAnchor="64,128" Velocity="0,0" Duration="5" />
-				<Pose Image="/shime28.png" ImageAnchor="64,128" Velocity="0,0" Duration="5" />
-				<Pose Image="/shime17.png" ImageAnchor="64,128" Velocity="0,0" Duration="5" />
-				<Pose Image="/shime29.png" ImageAnchor="64,128" Velocity="0,0" Duration="5" />
-				<Pose Image="/shime11.png" ImageAnchor="64,128" Velocity="0,0" Duration="5" />
+				<Pose Image="/shime50.png" ImageAnchor="64,128" Velocity="0,0" Duration="6" />
+				<Pose Image="/shime51.png" ImageAnchor="64,128" Velocity="0,0" Duration="9" />
+				<Pose Image="/shime52.png" ImageAnchor="64,128" Velocity="0,0" Duration="2" />
+				<Pose Image="/shime53.png" ImageAnchor="64,128" Velocity="0,0" Duration="9" />
+				<Pose Image="/shime54.png" ImageAnchor="64,128" Velocity="0,0" Duration="9" />
+				<Pose Image="/shime55.png" ImageAnchor="64,128" Velocity="0,0" Duration="6" />
+				<Pose Image="/shime56.png" ImageAnchor="64,128" Velocity="0,0" Duration="18" />
+				<Pose Image="/shime57.png" ImageAnchor="64,128" Velocity="0,0" Duration="6" />
+				<Pose Image="/shime58.png" ImageAnchor="64,128" Velocity="0,0" Duration="6" />
+				<Pose Image="/shime1.png" ImageAnchor="64,128" Velocity="0,0" Duration="18" />
+				<Pose Image="/shime59.png" ImageAnchor="64,128" Velocity="0,0" Duration="9" />
 			</Animation>
 		</Action>
 
@@ -719,3 +722,4 @@
 	</ActionList>
 
 </Mascot>
+
